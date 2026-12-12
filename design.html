@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative Designs — ENG. MOHAMMED ABOU NAKIRA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Alexandria:wght@400;600;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=worked2">
+<style>
+.dp-bar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px var(--s4);background:rgba(13,13,13,.92);backdrop-filter:blur(6px);border-bottom:1px solid #2c2c2c}
+.dp-back{color:#fff;text-decoration:none;font:800 14px/1 var(--f-display-ar);border:1.5px solid #555;border-radius:999px;padding:10px 16px;transition:.2s}
+.dp-back:hover,.dp-back:focus-visible{border-color:var(--red);background:var(--red);outline:none}
+.dp-brand{color:#bbb;font:900 12px/1.2 var(--f-display);letter-spacing:.08em;text-transform:uppercase;direction:ltr}
+.dp-head{padding:var(--s5) var(--s4) var(--s3);display:grid;grid-template-columns:1fr auto;gap:var(--s3);align-items:end}
+.dp-cat{display:inline-block;background:var(--red);color:#fff;font:700 12px/1 var(--f-display-ar);padding:6px 10px}
+.dp-head h1{font:900 clamp(30px,5vw,58px)/1.15 var(--f-display-ar);margin:14px 0 8px;color:#fff}
+.dp-head p{margin:0;color:#c9c9c9;max-width:60ch}
+.dp-head .count{font:900 clamp(44px,6vw,80px)/.9 var(--f-display);font-stretch:125%;color:var(--red);direction:ltr;text-align:left}
+.dp-head .count small{display:block;font:700 12px/1.4 var(--f-display);letter-spacing:.08em}
+.dp-gallery{display:grid;grid-template-columns:repeat(2,1fr);align-items:start;gap:var(--s3);padding:0 var(--s4) var(--s5);max-width:1200px;margin:0 auto}
+.dp-gallery.one{grid-template-columns:1fr;max-width:900px}
+.dp-gallery button{display:block;width:100%;padding:0;border:1px solid #2c2c2c;border-radius:var(--radius-card);overflow:hidden;background:#0b1020;cursor:zoom-in;position:relative}
+.dp-gallery button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.dp-gallery img{display:block;width:100%;height:auto;transition:transform .5s}
+.dp-gallery button:hover img{transform:scale(1.015)}
+.dp-gallery .n{position:absolute;top:12px;inset-inline-start:12px;background:var(--ink);color:#fff;font:900 12px/1 var(--f-display);padding:6px 9px;direction:ltr}
+.dp-case{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);padding:0 var(--s4) var(--s4);max-width:1200px;margin:0 auto;color:#ddd}
+.dp-case div{border-top:2px solid var(--red);padding-top:14px}
+.dp-case b{display:block;font:800 18px/1.4 var(--f-display-ar);color:#fff;margin-bottom:6px}
+.dp-note{max-width:1200px;margin:0 auto;padding:0 var(--s4) var(--s4);color:#888;font-size:13px}
+.dp-nav{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2);padding:0 var(--s4) var(--s5);max-width:1200px;margin:0 auto}
+.dp-nav a{display:block;padding:18px;border:1.5px solid #444;border-radius:var(--radius-card);color:#fff;text-decoration:none;font:800 16px/1.4 var(--f-display-ar);transition:.2s}
+.dp-nav a small{display:block;color:#999;font:700 11px/1 var(--f-display);letter-spacing:.08em;margin-bottom:8px}
+.dp-nav a:hover,.dp-nav a:focus-visible{border-color:var(--red);outline:none}
+.dp-nav a.next{text-align:end}
+.dp-missing{padding:var(--s5) var(--s4);text-align:center;color:#fff}
+.dp-missing h1{font:900 34px/1.3 var(--f-display-ar)}
+.dp-missing a{display:inline-block;margin-top:16px;background:var(--red);color:#fff;padding:12px 20px;text-decoration:none;font:800 15px/1 var(--f-display-ar)}
+.lb{position:fixed;inset:0;z-index:999;background:rgba(8,8,8,.94);display:flex;align-items:center;justify-content:center;touch-action:pan-y}
+.lb[hidden]{display:none}
+.lb img{max-width:calc(100% - 120px);max-height:calc(100% - 100px);object-fit:contain;box-shadow:0 10px 50px rgba(0,0,0,.6)}
+.lb button{position:absolute;border:0;border-radius:50%;width:46px;height:46px;background:rgba(255,255,255,.92);color:var(--ink);font:900 18px/1 var(--f-display);cursor:pointer}
+.lb button:hover,.lb button:focus-visible{background:var(--red);color:#fff;outline:none}
+.lb .x{top:16px;inset-inline-end:16px}
+.lb .prev{inset-inline-start:16px;top:50%;transform:translateY(-50%)}
+.lb .next{inset-inline-end:16px;top:50%;transform:translateY(-50%)}
+.lb .pos{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#fff;font:900 14px/1 var(--f-display);direction:ltr;background:rgba(0,0,0,.6);padding:8px 12px}
+@media (max-width:760px){
+  .dp-head{grid-template-columns:1fr}.dp-head .count{text-align:right}
+  .dp-case{grid-template-columns:1fr}
+  .dp-gallery{grid-template-columns:1fr}
+  .dp-nav{grid-template-columns:1fr}.dp-nav a.next{text-align:start}
+  .lb img{max-width:100%;max-height:calc(100% - 140px)}
+  .lb .prev,.lb .next{top:auto;bottom:12px;transform:none}
+  .dp-brand{display:none}
+}
+</style>
+</head>
+<body>
+<main class="canvas">
+  <nav class="dp-bar" aria-label="تنقّل">
+    <a class="dp-back" href="index.demo-designs.html#designs">→ رجوع للتصاميم</a>
+    <span class="dp-brand">Creative Designs — Portfolio 2026</span>
+  </nav>
+  <section class="paper-dark" id="dp" aria-live="polite"></section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عرض التصميم" hidden>
+  <img id="lbImg" alt="">
+  <button class="x" type="button" data-close aria-label="إغلاق">✕</button>
+  <button class="prev" type="button" aria-label="التصميم السابق">→</button>
+  <button class="next" type="button" aria-label="التصميم التالي">←</button>
+  <span class="pos" id="lbPos"></span>
+</div>
+
+<script src="assets/designs-data.js"></script>
+<script>
+(function(){
+  var root=document.getElementById('dp');
+  var all=window.DESIGN_PROJECTS||[], cats=window.DESIGN_CATS||{}, cs=window.DESIGN_CASE||{};
+  var slug=new URLSearchParams(location.search).get('p');
+  var i=-1; all.forEach(function(p,k){ if(p.slug===slug) i=k; });
+  function el(tag,cls,txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+
+  if(i<0){
+    var m=el('div','dp-missing');
+    m.appendChild(el('h1',null,'المشروع غير موجود'));
+    m.appendChild(el('p',null,'ربما تغيّر الرابط. ارجع إلى قسم التصاميم واختر مشروعًا.'));
+    var a=el('a',null,'كل التصاميم'); a.href='index.demo-designs.html#designs'; m.appendChild(a);
+    root.appendChild(m); return;
+  }
+  var p=all[i], imgs=p.images, cat=cats[p.cat]||{ar:'',en:''};
+  document.title=p.title+' — Creative Designs';
+
+  var head=el('div','dp-head'), h=el('div');
+  h.appendChild(el('span','dp-cat',cat.ar));
+  h.appendChild(el('h1',null,p.title));
+  if(p.desc && p.desc!==p.title) h.appendChild(el('p',null,p.desc));
+  var c=el('div','count',String(imgs.length).padStart(2,'0')); c.appendChild(el('small',null,(imgs.length===1?'DESIGN':'DESIGNS')+' / '+cat.en.toUpperCase()));
+  head.appendChild(h); head.appendChild(c); root.appendChild(head);
+
+  var g=el('div','dp-gallery'+(imgs.length===1?' one':''));
+  imgs.forEach(function(src,k){
+    var b=el('button'); b.type='button'; b.setAttribute('aria-label','تكبير التصميم '+(k+1)+' من '+imgs.length);
+    var im=el('img'); im.src=src; im.alt=p.title+' — تصميم '+(k+1); im.loading=k?'lazy':'eager';
+    b.appendChild(im); if(imgs.length>1) b.appendChild(el('span','n',(k+1)+' / '+imgs.length));
+    b.addEventListener('click',function(){ open(k,b); });
+    g.appendChild(b);
+  });
+  root.appendChild(g);
+
+  var t=cs[p.cat];
+  if(t){
+    var cw=el('div','dp-case');
+    ['التحدي','الحل','النتيجة'].forEach(function(n,k){ var d=el('div'); d.appendChild(el('b',null,n)); d.appendChild(el('p',null,t[k])); cw.appendChild(d); });
+    root.appendChild(cw);
+    root.appendChild(el('p','dp-note','نص مبدئي — يُستبدل بتفاصيل المشروع الفعلية.'));
+  }
+
+  var nav=el('nav','dp-nav'); nav.setAttribute('aria-label','مشاريع أخرى');
+  var pv=all[(i-1+all.length)%all.length], nx=all[(i+1)%all.length];
+  [[pv,'prev','← PREVIOUS PROJECT'],[nx,'next','NEXT PROJECT →']].forEach(function(o){
+    var a=el('a',o[1]); a.href='design.html?p='+encodeURIComponent(o[0].slug);
+    a.appendChild(el('small',null,o[2])); a.appendChild(document.createTextNode(o[0].title)); nav.appendChild(a);
+  });
+  root.appendChild(nav);
+
+  // lightbox
+  var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), pos=document.getElementById('lbPos');
+  var prev=lb.querySelector('.prev'), next=lb.querySelector('.next'), idx=0, opener=null, sx=null;
+  function show(k){ idx=(k+imgs.length)%imgs.length; lbImg.src=imgs[idx]; lbImg.alt=p.title+' — تصميم '+(idx+1); pos.textContent=(idx+1)+' / '+imgs.length; }
+  function open(k,b){ opener=b; prev.hidden=next.hidden=pos.hidden=imgs.length<2; show(k); lb.hidden=false; document.body.style.overflow='hidden'; lb.querySelector('.x').focus(); }
+  function close(){ lb.hidden=true; document.body.style.overflow=''; if(opener) opener.focus(); }
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+  prev.addEventListener('click',function(){ show(idx-1); });
+  next.addEventListener('click',function(){ show(idx+1); });
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden) return;
+    if(e.key==='Escape') close();
+    else if(e.key==='ArrowLeft') show(idx+1);
+    else if(e.key==='ArrowRight') show(idx-1);
+  });
+  lb.addEventListener('touchstart',function(e){ sx=e.touches[0].clientX; },{passive:true});
+  lb.addEventListener('touchend',function(e){ if(sx===null) return; var dx=e.changedTouches[0].clientX-sx; sx=null; if(Math.abs(dx)>40&&imgs.length>1) show(dx<0?idx+1:idx-1); },{passive:true});
+})();
+</script>
+</body>
+</html>
