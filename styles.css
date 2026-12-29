@@ -343,3 +343,25 @@ footer { background: var(--black); color: #8b8b8b; padding: 18px var(--s4); disp
   .contacts { flex-direction: column; align-items: center; gap: 16px; }
   footer { flex-direction: column; gap: 6px; text-align: center; }
 }
+
+/* Video & Motion: storyboard dialog */
+.motion-grid .video { font: inherit; padding: 0; cursor: pointer; text-align: start; width: 100%; }
+.mo-motion { position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,.9); display: grid; place-items: center; padding: 16px; overflow: hidden; }
+.mo-motion[hidden] { display: none; }
+.mm-box { position: relative; width: min(960px, 100%); max-height: calc(100vh - 32px); overflow: auto; background: #0d0d0d; border: 1px solid #2c2c2c; border-radius: var(--radius-card); padding: var(--s4); color: #fff; overscroll-behavior: contain; }
+.mm-x { position: sticky; top: 0; float: inline-end; width: 40px; height: 40px; background: var(--red); color: #fff; border: 0; font-size: 24px; line-height: 1; cursor: pointer; }
+.mm-x:focus-visible, .mm-nav button:focus-visible, .mm-drive:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.mm-num { font: 800 13px/1 var(--f-display-ar); color: var(--red); margin: 0 0 8px; text-align: right; }
+.mm-box h3 { font: 800 22px/1.35 var(--f-display-ar); margin: 0 0 8px; }
+.mm-desc { font-size: 15px; color: #ccc; margin: 0; }
+.mm-cover { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; margin: 14px 0; border: 1px solid #2c2c2c; }
+.mm-sb h4 { font: 800 15px/1 var(--f-display-ar); margin: 0 0 10px; }
+.mm-frames { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.mm-frames figure { margin: 0; }
+.mm-frames img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border: 1px solid #2c2c2c; }
+.mm-frames figcaption { font-size: 12px; color: #bbb; margin-top: 4px; }
+.mm-empty { font-size: 14px; color: #999; }
+.mm-drive { display: inline-block; margin-top: 14px; background: var(--red); color: #fff; padding: 10px 18px; text-decoration: none; font-weight: 700; }
+.mm-nav { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 14px; }
+.mm-nav button { background: none; border: 1px solid #444; color: #fff; padding: 8px 14px; cursor: pointer; font: inherit; }
+@media (max-width: 600px) { .mm-frames { grid-template-columns: repeat(2, 1fr); } .mm-box h3 { font-size: 18px; } }
