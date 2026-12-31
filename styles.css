@@ -116,7 +116,7 @@ a { color: inherit; }
 }
 .hero-o img { position: absolute; width: 150%; max-width: none; left: -25%; top: -6%; filter: grayscale(1) contrast(1.45) brightness(1.05); }
 .hero-gif { padding: 0; background: #ecebe8; line-height: 0; }
-.hero-gif img { display: block; width: 100%; height: auto; }
+.hero-gif img, .hero-gif video { display: block; width: 100%; height: auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .signature { display: flex; justify-content: center; gap: 10px; align-items: center; margin: var(--s2) 0 var(--s4); padding-left: 14%; }
 .signature span { font: 700 34px/1 var(--f-hand-ar); color: var(--ink); }
